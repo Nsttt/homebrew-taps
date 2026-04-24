@@ -1,20 +1,20 @@
 class Vmrss < Formula
   desc "Inspect resident memory usage by process tree on macOS"
   homepage "https://github.com/Nsttt/vmrss-mac"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/Nsttt/vmrss-mac/releases/download/v0.1.1/vmrss-v0.1.1-macos-arm64.tar.gz"
-      sha256 "a51ea9bb48b97341f2de4de3d8038be0d5a73320b991a8f58f067781784ccedb"
+      url "https://github.com/Nsttt/vmrss-mac/releases/download/v0.1.2/vmrss-v0.1.2-macos-arm64.tar.gz"
+      sha256 "086620039a1e3777f0143b2e91aba9c2bb71257fcc96df1452695a233aeddd64"
     end
 
     on_intel do
-      url "https://github.com/Nsttt/vmrss-mac/releases/download/v0.1.1/vmrss-v0.1.1-macos-x86_64.tar.gz"
-      sha256 "fc622e636c32c2508b5c275ba0f33c9980e16787cdafb0593dcee46b98a8650e"
+      url "https://github.com/Nsttt/vmrss-mac/releases/download/v0.1.2/vmrss-v0.1.2-macos-x86_64.tar.gz"
+      sha256 "2a0ab00d61191ecefce0c9e7f5b52e3ab7b12bd7a4e32a9b776f177542fcbfcc"
     end
   end
 
